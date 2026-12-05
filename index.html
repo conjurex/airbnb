@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Property Name] | Vacation rental in Meridian, Idaho</title>
+<meta name="description" content="Four-bedroom, three-bath vacation rental in Meridian, Idaho with a full kitchen, fenced backyard and covered patio. Book direct.">
+<meta property="og:title" content="[Property Name] | Vacation rental in Meridian, Idaho">
+<meta property="og:description" content="Four bedrooms, a full kitchen and a fenced backyard with a covered patio. Book direct.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/living-room-1800.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#16233B;--ink:#3B4659;--muted:#4B5668;--brass:#A9823F;--sage:#E8ECE5;--paper:#F3F4F1;--line:#D5D9D0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--navy);font-family:'Figtree',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+h1,h2,h3{font-family:'Bricolage Grotesque','Figtree',system-ui,sans-serif;margin:0;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--navy);padding:10px 16px;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+section{scroll-margin-top:12px}
+h2{font-size:44px;line-height:1.08}
+.lead{font-size:18px;line-height:1.65;color:var(--ink)}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;background:var(--navy);color:#fff;border-radius:8px;font-weight:600;font-size:16px;padding:0 24px}
+.btn:hover{background:#0D1626}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,24,44,.86) 0%,rgba(14,24,44,.6) 45%,rgba(14,24,44,.12) 100%);z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-top:28px;padding-bottom:88px;display:flex;flex-direction:column;gap:72px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+.brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:15px;font-weight:500}
+.top nav a{padding:10px 0}
+.top nav a:hover,.foot nav a:hover{text-decoration:underline}
+.top nav .pill{display:inline-flex;align-items:center;height:44px;padding:0 20px;border:1.5px solid #fff;border-radius:999px;font-weight:600}
+.top nav .pill:hover{background:#fff;color:var(--navy);text-decoration:none}
+.herobody{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:48px 40px}
+.herotext{flex:1 1 460px;max-width:620px;display:flex;flex-direction:column;gap:24px}
+.herotext h1{font-size:64px;line-height:1.02}
+.herotext p{font-size:19px;line-height:1.55;color:#E6EAF0;max-width:520px}
+.card{flex:0 1 400px;min-width:280px;background:#fff;color:var(--navy);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 24px 60px rgba(8,14,28,.35)}
+.card h2{font-size:24px;line-height:1.2}
+.card p{font-size:16px;line-height:1.5;color:var(--ink)}
+/* welcome */
+.welcome{padding-top:96px;padding-bottom:40px;display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.welcome .txt{flex:1 1 400px;display:flex;flex-direction:column;gap:22px}
+.welcome .txt p{max-width:520px}
+.welcome .pic{flex:1 1 440px;min-width:0}
+.welcome img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.stats{padding-bottom:96px;display:flex;flex-wrap:wrap;gap:0 32px;margin:0 auto;list-style:none}
+.stats li{flex:1 1 220px;border-top:1.5px solid var(--brass);padding:20px 0;display:flex;flex-direction:column;gap:6px}
+.stats b{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:34px;letter-spacing:-.02em}
+.stats span{font-size:15px;color:var(--muted)}
+/* rooms */
+.white{background:#fff}
+.rooms .wrap,.gal .wrap{padding-top:96px;padding-bottom:96px;display:flex;flex-direction:column;gap:44px}
+.rooms .intro{display:flex;flex-direction:column;gap:14px;max-width:640px}
+.roomgrid{display:flex;flex-wrap:wrap;gap:28px}
+.room{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.room img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;margin-bottom:10px}
+.room h3{font-size:22px}
+.room p{font-size:16px;line-height:1.55;color:var(--ink)}
+/* living */
+.living{padding-top:96px;padding-bottom:96px;display:flex;flex-direction:column;gap:56px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.row .pic{flex:1.3 1 480px;min-width:0}
+.row .pic img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.row .txt{flex:1 1 360px;display:flex;flex-direction:column;gap:20px}
+.row h2{font-size:40px;line-height:1.1}
+.pair{display:flex;flex-wrap:wrap;gap:28px}
+.pair figure{flex:1 1 360px;min-width:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.pair img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
+.pair figcaption{font-size:16px;line-height:1.55;color:var(--ink)}
+/* gallery */
+.shots{display:flex;flex-wrap:wrap;gap:16px}
+.shot{flex:1 1 240px;min-width:0}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;transition:opacity .2s}
+.shot:hover img{opacity:.88}
+/* amenities */
+.amen{padding-top:96px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:48px}
+.amen .l{flex:1 1 300px;display:flex;flex-direction:column;gap:16px}
+.amen .l p{font-size:17px;line-height:1.6;color:var(--ink);max-width:360px}
+.amen ul{flex:2 1 520px;display:flex;flex-wrap:wrap;gap:0 40px;list-style:none;margin:0;padding:0}
+.amen li{flex:1 1 280px;display:flex;align-items:flex-start;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.45}
+.amen li svg{flex:none;margin-top:2px}
+/* area */
+.area{background:var(--sage)}
+.area .wrap{padding-top:96px;padding-bottom:96px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:56px}
+.area .l{flex:1.1 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px;color:#2F3B2F}
+.area .l>p{font-size:18px;line-height:1.65;max-width:520px}
+.area ul{list-style:none;margin:8px 0 0;padding:0}
+.area li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:18px 0;border-bottom:1px solid #BFC8BA}
+.area li>div:first-child{flex:1 1 260px;display:flex;flex-direction:column;gap:4px}
+.area h3{font-size:20px;color:var(--navy)}
+.area li p{font-size:16px;line-height:1.55}
+.area .meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:15px}
+.area .time{font-weight:600}
+.area .meta a{text-decoration:underline;padding:6px 0}
+.map{flex:1 1 400px;min-width:0;min-height:480px;border-radius:16px;overflow:hidden;background:#DCE3D8}
+.map iframe{width:100%;height:100%;min-height:480px;border:0;display:block}
+/* reviews */
+.reviews{background:var(--navy);color:#fff}
+.reviews .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px 48px}
+.reviews h2{flex:1 1 320px}
+.reviews p{flex:1 1 360px;font-size:18px;line-height:1.65;color:#D5DCE8;max-width:520px}
+/* book */
+.book{padding-top:96px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:56px}
+.book .l{flex:1 1 360px;display:flex;flex-direction:column;gap:28px}
+.book dl{margin:0}
+.book dl div{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+.book dt{color:var(--muted)}
+.book dd{margin:0;font-weight:600;text-align:right}
+.widget{flex:1.2 1 440px;min-width:0;background:#fff;border-radius:16px;padding:32px;box-shadow:0 1px 0 var(--line),0 12px 40px rgba(22,35,59,.08)}
+/* footer */
+.foot{background:#0D1626;color:#D5DCE8}
+.foot .wrap{padding-top:56px;padding-bottom:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px 48px}
+.foot .brand{color:#fff;font-size:22px;margin-bottom:12px}
+.foot p{font-size:15px;line-height:1.6}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;align-content:flex-start}
+.foot nav a{padding:8px 0}
+.foot .copy{padding-bottom:40px;font-size:14px;color:#B3BDCE}
+@media(max-width:760px){
+ .wrap{padding-left:20px;padding-right:20px}
+ h2{font-size:34px}
+ .herotext h1{font-size:42px}
+ .hero .wrap{gap:48px;padding-bottom:56px}
+ .welcome,.living,.amen,.book{padding-top:64px;padding-bottom:64px}
+ .stats{padding-bottom:64px}
+ .rooms .wrap,.gal .wrap,.area .wrap{padding-top:64px;padding-bottom:64px}
+ .row h2{font-size:30px}
+ .map,.map iframe{min-height:320px}
+ .widget{padding:20px}
+ .top nav{gap:4px 20px}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <img src="img/living-room-1800.jpg" srcset="img/living-room-900.jpg 900w, img/living-room-1800.jpg 1800w" sizes="100vw" alt="Living room with a white fireplace, leather sofa and striped chairs" decoding="async" fetchpriority="high">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#">[Property Name]</a>
+      <nav aria-label="Main">
+<a href="#stay">The home</a>
+<a href="#rooms">Rooms</a>
+<a href="#gallery">Gallery</a>
+<a href="#amenities">Amenities</a>
+<a href="#area">Area</a>
+<a href="#reviews">Reviews</a>
+        <a class="pill" href="#book">Book now</a>
+      </nav>
+    </div>
+    <div class="herobody">
+      <div class="herotext">
+        <h1>A comfortable home base in Meridian</h1>
+        <p>Four bedrooms, a full kitchen and a fenced backyard with a covered patio. Room for the whole group to spread out.</p>
+      </div>
+      <div class="card">
+        <h2>Check availability</h2>
+        <p>See open dates, the full price and book securely on this site.</p>
+        <a class="btn" href="#book">See dates and prices</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="stay" class="wrap welcome">
+  <div class="txt">
+    <h2>Bright rooms, vaulted ceilings, space for everyone</h2>
+    <p class="lead">This two-story home is built for a real stay, not just a night. Cook together in the full kitchen, spread out in the family room, then wind down on the covered patio.</p>
+    <p class="lead">[Add two sentences about the neighborhood and who the home suits best: families, work trips, long stays.]</p>
+  </div>
+  <div class="pic"><img src="img/front-1536.jpg" alt="Front of the two-story home with a two-car garage and a landscaped lawn" decoding="async"></div>
+</section>
+
+<ul class="wrap stats">
+  <li><b>4</b><span>Bedrooms</span></li>
+  <li><b>3</b><span>Bathrooms</span></li>
+  <li><b>[8]</b><span>Guests</span></li>
+  <li><b>1,672</b><span>Square feet</span></li>
+</ul>
+
+<section id="rooms" class="rooms white">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Four bedrooms, each styled its own way</h2>
+      <p class="lead">Beds for up to [8] guests across a king, two queens and a twin pair.</p>
+    </div>
+    <div class="roomgrid">
+<article class="room"><img class="r45" src="img/primary-bedroom-900.jpg" srcset="img/primary-bedroom-900.jpg 900w, img/primary-bedroom-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Primary bedroom with a king bed, blue curtains and a leather armchair" loading="lazy" decoding="async"><h3>Primary suite</h3><p>King bed, a private bathroom and a walk-in closet.</p></article>
+<article class="room"><img class="r45" src="img/bedroom-navy-900.jpg" srcset="img/bedroom-navy-900.jpg 900w, img/bedroom-navy-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Bedroom with a queen bed and a woven headboard" loading="lazy" decoding="async"><h3>Queen room, woven headboard</h3><p>Queen bed with navy floral linens and a big front window.</p></article>
+<article class="room"><img class="r45" src="img/bedroom-olive-900.jpg" srcset="img/bedroom-olive-900.jpg 900w, img/bedroom-olive-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Bedroom with a queen bed and olive-print bedding" loading="lazy" decoding="async"><h3>Queen room, tufted headboard</h3><p>Queen bed with a tufted headboard and a closet.</p></article>
+<article class="room"><img class="r45" src="img/bedroom-twin-900.jpg" srcset="img/bedroom-twin-900.jpg 900w, img/bedroom-twin-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Bedroom with two twin beds and blue quilts" loading="lazy" decoding="async"><h3>Twin room</h3><p>Two twin beds with a shared nightstand and a closet.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="living" class="wrap living">
+  <div class="row">
+    <div class="pic"><img src="img/kitchen-1800.jpg" srcset="img/kitchen-900.jpg 900w, img/kitchen-1800.jpg 1800w" sizes="(min-width:900px) 55vw, 100vw" alt="Kitchen with cream cabinets, dark granite counters and a breakfast bar" loading="lazy" decoding="async"></div>
+    <div class="txt">
+      <h2>Cook, gather and spread out</h2>
+      <p class="lead">The kitchen has granite counters, stainless appliances and a breakfast bar with two stools. The pantry holds an air fryer, slow cooker, pressure cooker, rice cooker, blender and toaster, and a cabinet of labeled spices covers the basics.</p>
+    </div>
+  </div>
+  <div class="pair">
+    <figure><img src="img/dining-room-900.jpg" srcset="img/dining-room-900.jpg 900w, img/dining-room-1800.jpg 1800w" sizes="(min-width:900px) 45vw, 100vw" alt="Dining table with a chandelier and a sliding door to the patio" loading="lazy" decoding="async"><figcaption>Dining room with a sliding door straight out to the patio.</figcaption></figure>
+    <figure><img src="img/family-room-900.jpg" srcset="img/family-room-900.jpg 900w, img/family-room-1800.jpg 1800w" sizes="(min-width:900px) 45vw, 100vw" alt="Family room with a brown sectional sofa and large windows" loading="lazy" decoding="async"><figcaption>Family room with a sectional sofa and a TV with a sound bar.</figcaption></figure>
+  </div>
+  <div class="row">
+    <div class="txt">
+      <h2>Step outside</h2>
+      <p class="lead">A covered patio opens off the dining room onto a fenced lawn with mature trees and a storage shed.</p>
+    </div>
+    <div class="pic"><img src="img/exterior-patio-1800.jpg" srcset="img/exterior-patio-900.jpg 900w, img/exterior-patio-1800.jpg 1800w" sizes="(min-width:900px) 55vw, 100vw" alt="Back of the house with a covered patio, sliding glass door and fenced lawn" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section id="gallery" class="gal white">
+  <div class="wrap">
+    <h2>Take a look around</h2>
+    <div class="shots">
+<a class="shot" href="img/family-room-tv-1800.jpg" aria-label="Open larger photo: Family room with a TV and a brown sectional"><img src="img/family-room-tv-900.jpg" srcset="img/family-room-tv-900.jpg 900w, img/family-room-tv-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Family room with a TV and a brown sectional" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/primary-suite-1800.jpg" aria-label="Open larger photo: Primary suite bathroom and walk-in closet"><img src="img/primary-suite-900.jpg" srcset="img/primary-suite-900.jpg 900w, img/primary-suite-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Primary suite bathroom and walk-in closet" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/bathroom-1800.jpg" aria-label="Open larger photo: Bathroom with a tub and shower and open shelving"><img src="img/bathroom-900.jpg" srcset="img/bathroom-900.jpg 900w, img/bathroom-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Bathroom with a tub and shower and open shelving" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/powder-room-1800.jpg" aria-label="Open larger photo: Half bathroom with an oak vanity"><img src="img/powder-room-900.jpg" srcset="img/powder-room-900.jpg 900w, img/powder-room-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Half bathroom with an oak vanity" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/pantry-1800.jpg" aria-label="Open larger photo: Pantry shelves with small kitchen appliances"><img src="img/pantry-900.jpg" srcset="img/pantry-900.jpg 900w, img/pantry-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Pantry shelves with small kitchen appliances" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/spice-cabinet-1800.jpg" aria-label="Open larger photo: Cabinet with labeled spice jars"><img src="img/spice-cabinet-900.jpg" srcset="img/spice-cabinet-900.jpg 900w, img/spice-cabinet-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Cabinet with labeled spice jars" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/laundry-1800.jpg" aria-label="Open larger photo: Laundry area with a washer, dryer and iron"><img src="img/laundry-900.jpg" srcset="img/laundry-900.jpg 900w, img/laundry-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Laundry area with a washer, dryer and iron" loading="lazy" decoding="async"></a>
+<a class="shot" href="img/backyard-1800.jpg" aria-label="Open larger photo: Backyard with a storage shed and fall trees"><img src="img/backyard-900.jpg" srcset="img/backyard-900.jpg 900w, img/backyard-1800.jpg 1800w" sizes="(min-width:900px) 25vw, (min-width:600px) 50vw, 100vw" alt="Backyard with a storage shed and fall trees" loading="lazy" decoding="async"></a>
+    </div>
+  </div>
+</section>
+
+<section id="amenities" class="wrap amen">
+  <div class="l">
+    <h2>What the home offers</h2>
+    <p>[Add: guest parking, pet policy, and anything else guests ask about.]</p>
+  </div>
+  <ul>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Wi-Fi throughout the home</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Heating and cooling</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Full kitchen with granite counters and stainless appliances</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Pantry with air fryer, slow cooker, pressure cooker and rice cooker</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Cabinet of labeled spices and cooking basics</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Washer, dryer, iron and ironing board</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>TV with a sound bar in the family room</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Fireplace in the living room</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ceiling fans in the living room and primary bedroom</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Covered patio and a fenced backyard</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Sliding door from the dining room to the patio</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5240" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Walk-in closet in the primary suite</span></li>
+  </ul>
+</section>
+
+<section id="area" class="area">
+  <div class="wrap">
+    <div class="l">
+      <h2>Around Meridian</h2>
+      <p>Meridian sits between Boise and Nampa in the Treasure Valley. These are good places to start. Drive times are approximate.</p>
+      <ul>
+<li><div><h3>Julius M. Kleiner Memorial Park</h3><p>A 58-acre park with walking paths, a fishing pond, playgrounds and a year-round 18-hole disc golf course. Free summer concerts play at the bandshell.</p></div><div class="meta"><span class="time">15 min drive</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Julius+M.+Kleiner+Memorial+Park+Meridian+ID" target="_blank" rel="noopener">Directions<span class="sr"> to Julius M. Kleiner Memorial Park (opens in a new tab)</span></a></div></li>
+<li><div><h3>Settlers Park</h3><p>A city park with a stocked fishing pond, a splash pad, tennis courts and summer movie nights.</p></div><div class="meta"><span class="time">4 min drive</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Settlers+Park+Meridian+ID" target="_blank" rel="noopener">Directions<span class="sr"> to Settlers Park (opens in a new tab)</span></a></div></li>
+<li><div><h3>Roaring Springs Water Park</h3><p>Idaho's largest water park, open May through September. Wahooz Family Fun Zone is next door. Check season dates before you plan around it.</p></div><div class="meta"><span class="time">15 min drive</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Roaring+Springs+Water+Park+Meridian+ID" target="_blank" rel="noopener">Directions<span class="sr"> to Roaring Springs Water Park (opens in a new tab)</span></a></div></li>
+<li><div><h3>Downtown Meridian and Generations Plaza</h3><p>A historic downtown with shops, cafes and breweries, plus a plaza with a fountain, gardens and shaded seating.</p></div><div class="meta"><span class="time">9 min drive</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Generations+Plaza+Meridian+ID" target="_blank" rel="noopener">Directions<span class="sr"> to Downtown Meridian and Generations Plaza (opens in a new tab)</span></a></div></li>
+<li><div><h3>Boise Airport</h3><p>Meridian to the airport is roughly a 15-minute drive. Downtown Boise is about 20 minutes east of Meridian.</p></div><div class="meta"><span class="time">22 min drive</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Boise+Airport+BOI" target="_blank" rel="noopener">Directions<span class="sr"> to Boise Airport (opens in a new tab)</span></a></div></li>
+      </ul>
+    </div>
+    <div class="map">
+      <iframe title="Map of the Meridian, Idaho area" src="https://www.google.com/maps?q=Meridian,+ID&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <h2>Guest reviews</h2>
+    <p>Reviews from past guests will appear here once the listing has completed stays.</p>
+  </div>
+</section>
+
+<section id="book" class="wrap book">
+  <div class="l">
+    <h2>Book your stay</h2>
+    <dl>
+<div><dt>Check in</dt><dd>[3:00 PM]</dd></div>
+<div><dt>Check out</dt><dd>[11:00 AM]</dd></div>
+<div><dt>Minimum stay</dt><dd>[2 nights]</dd></div>
+<div><dt>Cancellation</dt><dd>[Policy]</dd></div>
+    </dl>
+  </div>
+  <div class="widget">
+    <!-- BOOKING ENGINE: paste the embed snippet from Lodgify or OwnerRez inside this div, and delete the placeholder paragraph below. -->
+    <div id="booking-widget">
+      <h3 style="font-size:26px;margin-bottom:12px">Online booking opens soon</h3>
+      <p class="lead">To ask about dates in the meantime, contact the host at [email address] or [phone number].</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <div class="brand">[Property Name]</div>
+      <p>Hosted by [Host name]<br>[email address]<br>[phone number]</p>
+    </div>
+    <nav aria-label="Footer">
+<a href="#stay">The home</a>
+<a href="#rooms">Rooms</a>
+<a href="#gallery">Gallery</a>
+<a href="#amenities">Amenities</a>
+<a href="#area">Area</a>
+<a href="#reviews">Reviews</a>
+    </nav>
+  </div>
+  <div class="wrap copy">© 2026 [Property Name]. All rights reserved.</div>
+</footer>
+</body>
+</html>
